@@ -1,0 +1,11 @@
+{
+  "modid": "fullscreenhd",
+  "name": "Fullscreen HD 全屏高清",
+  "author_list": ["b6x2yqyvsr-dotcom"],
+  "description": "强制以显示器原生高分辨率全屏运行，并将角色选择界面的低分辨率大立绘在内存中增强到 2560×1600。需要 ModTheSpire 与 BaseMod。",
+  "version": "1.1.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.24.0",
+  "dependencies": ["basemod"],
+  "optional_dependencies": []
+}

@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Implementation-Title: FullscreenHD
+Implementation-Version: 1.1.0
+Created-By: FullscreenHD build
