@@ -9,9 +9,8 @@
 
 不需要修改游戏或任何 mod 的原文件；不改卡牌、战斗、存档与数值。
 
-![Fullscreen HD banner](docs/banner.png)
 
-> 测试截图（Ironclad 选人界面，基础测试配置，输出 2560×1600）见下方“实测结果”。
+
 
 ---
 
@@ -89,13 +88,10 @@ src/main/java/fullscreenhd/
 - **1.1.0**：新增角色选择界面 2560×1600 立绘增强；新增第二项配置开关。
 - **1.0.0**：强制原生高分辨率全屏启动，修复 Retina 全屏被降为 1440×900 的问题。
 
-详见 [CHANGELOG.md](CHANGELOG.md)。
 
 ---
 
 ## 许可与素材说明
 
 - 本源仓库代码采用 [MIT License](LICENSE)。
-- `docs/character-select-2560.png` 中的游戏画面来自 *Slay the Spire*，相关美术与商标版权归 Mega Crit 及其许可方所有，仅作模组展示使用。
-- 封面插画 `docs/cover-art.jpg` 由项目作者提供并从其截图中裁剪而来（原截图来源：`wjdwoghks37.tistory.com`，标题为 Re:Zero 的 Ferris 插画）。`docs/banner.png`、`docs/workshop-image.jpg` 是在此基础上制作的展示图；插画版权归原作者所有，仅作封面展示，不在 MIT 许可范围内。
-- 本项目不包含、也不修改任何第三方 mod 的美术资源；角色选择立绘增强只在内存中处理玩家本机已有内容。
+
